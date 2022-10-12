@@ -3,18 +3,18 @@
 ## Pages
 
 The MSX memory is divided in four pages:
-Page 0 from &h0000 to &h3FFF
-Page 1 from &h4000 to &h7FFF
-Page 2 from &h8000 to &hBFFF
-Page 3 from &hC000 to &hFFFF
+- Page 0 from &h0000 to &h3FFF
+- Page 1 from &h4000 to &h7FFF
+- Page 2 from &h8000 to &hBFFF
+- Page 3 from &hC000 to &hFFFF
 
 ## Slots
 
 The MSX has 4 slots. Those slots can be (example):
-Slot 0: ROM-BIOS
-Slot 1: Cartridge A
-Slot 2: RAM
-Slot 3: Cartridge B
+- Slot 0: ROM-BIOS
+- Slot 1: Cartridge A
+- Slot 2: RAM
+- Slot 3: Cartridge B
 
 You can map a specific slot to a Page using this instruction:
 `OUT &HA8,&b33221100`
