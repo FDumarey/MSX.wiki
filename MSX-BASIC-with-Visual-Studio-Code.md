@@ -16,9 +16,7 @@ I made three tasks:
 - to compile with MSXBAS2ROM and startup the WebMSX site in order to run the .ROM directly
 - to compile and copy the ROM file to my Synology NAS system. In that way I can mount it directly on my MSXVR and use it on a real MSX system
 
-`
-        "tasks": [
-        {
+`       {
             "label": "Compile MSX Basic to ROM",
             "type": "shell",
             "command": "cd \"${fileDirname}\"; msxbas2rom -c ${fileBasename}"
@@ -35,6 +33,4 @@ I made three tasks:
             "type": "shell",
             "command": "cd \"${fileDirname}\"; msxbas2rom -c ${fileBasename}; copy ${fileDirname}\\${fileBasenameNoExtension}.rom \\\\synology\\msxvr\\rom"
         }
-        
-    ]
 `
