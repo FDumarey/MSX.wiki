@@ -8,9 +8,9 @@ MSX-2 added some Video RAM with the v9938 chip in order to have a total of 128KB
 ## Programming the VRAM
 
 The VRAM is used for all graphical presentations, and thus output to a monitor. In short, there are 3 types of modes available:
-* the **TEXT **modes, used for showing character patterns on the screen
-* the **TILE **modes, used for showing tiles and sprites on the screen in multi-color
-* the **BITMAP **modes, used for showing pixels in different colors on the screen
+* the **TEXT** modes, used for showing character patterns on the screen
+* the **TILE** modes, used for showing tiles and sprites on the screen in multi-color
+* the **BITMAP** modes, used for showing pixels in different colors on the screen
 
 Dependent of the size of the corresponding mode, multiple "pages" are available to work in. In MSX-BASIC there is a SET PAGE command available for modes SCREEN 5 and higher, but not for the lower modes. The VDP register#2 bit 5 that handles this paging has another purpose in the lower screen modes.
 
@@ -42,7 +42,7 @@ The only way to use all VRAM is to use real CPU related instructions. Hereunder 
 * `OUT#99` with address-part two: bits A8 until A13, bit 6= 0(read) or 1(write), bit 7=0
 
 Then one can read or write data using this instruction:
-* `OUT#98` with the data to write, or INP#98 for reading the data
+* `OUT#98` with the data to write, or `INP#98` for reading the data
 
 ### Fusion-C tile library
 
