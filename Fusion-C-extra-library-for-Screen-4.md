@@ -177,7 +177,7 @@ void SC4SetTilePattern(unsigned char block, unsigned char tilenumber, char *p_pa
 {
   unsigned int Address;
   
-  if (block>3) return; //illegal block number
+  if (block>2) return; //illegal block number
 
   Address = SC4BasePatternAddress + block * 256 + tilenumber * 8;
   SC4Vpoke(Address, p_pattern[0]);
@@ -190,7 +190,7 @@ void SC4SetTileColor(unsigned char block, unsigned char tilenumber, char *p_colo
 {
   unsigned int Address;
   
-  if (block>3) return; //illegal block number
+  if (block>2) return; //illegal block number
 
   Address = SC4BaseColorAddress + block * 256 + tilenumber * 8;
   SC4Vpoke(Address, p_color[0]);
@@ -203,7 +203,7 @@ void SC4PutTile(unsigned char block, unsigned char tilenumber, unsigned char x, 
 {
   unsigned int Address;
 
-  if (block>3 || x>31 || y>7) return; //illegal parameter
+  if (block>2 || x>31 || y>7) return; //illegal parameter
 
   Address = SC4BaseNameAddress + block * 256 + y * 32 + x;
   SC4Vpoke(Address, tilenumber);
